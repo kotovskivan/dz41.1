@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Іван Петренко",
+    "email": "ivan.petrenko@example.com",
+    "phone": "+380671112233",
+    "company": {
+      "name": "ТОВ «Сяйво»"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Олена Коваль",
+    "email": "olena.koval@example.com",
+    "phone": "+380501234567",
+    "company": {
+      "name": "ПП «Кедр»"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Артем Шевченко",
+    "email": "artem.shevchenko@example.com",
+    "phone": "+380931234567",
+    "company": {
+      "name": "ТОВ «Вектор»"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Марія Іващенко",
+    "email": "m.ivashchenko@example.com",
+    "phone": "+380962223344",
+    "company": {
+      "name": "ТОВ «Астра»"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Сергій Бондар",
+    "email": "serhii.bondar@example.com",
+    "phone": "+380731112244",
+    "company": {
+      "name": "ФОП Бондар"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Наталія Левченко",
+    "email": "n.levchenko@example.com",
+    "phone": "+380662223355",
+    "company": {
+      "name": "ТОВ «Глорія»"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Дмитро Орлик",
+    "email": "d.orlyk@example.com",
+    "phone": "+380503334455",
+    "company": {
+      "name": "ПП «Обрій»"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Світлана Романюк",
+    "email": "svitlana.romanyuk@example.com",
+    "phone": "+380967778899",
+    "company": {
+      "name": "ТОВ «Альфа-Плюс»"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Юрій Савченко",
+    "email": "yurii.savchenko@example.com",
+    "phone": "+380931112255",
+    "company": {
+      "name": "ТОВ «Прогрес»"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Ганна Мельник",
+    "email": "hanna.melnyk@example.com",
+    "phone": "+380671234567",
+    "company": {
+      "name": "ТОВ «Едельвейс»"
+    }
+  }
+]
