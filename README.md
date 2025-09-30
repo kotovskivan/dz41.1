@@ -1,7 +1,21 @@
-# ДЗ 41.1: useEffect і Axios
+# React + useEffect + axios
 
-Джерелом даних є локальні файли у `public/data`: `users.json`, `posts.json`. Запити виконуються через `axios` у `useEffect`. Стан: `idle | loading | success | error`. Рефетч відбувається при зміні `userId`.
+Мета: продемонструвати ініціалізацію HTTP-запитів у React за допомогою `useEffect` і `axios` з обробкою станів завантаження, успіху та помилки, а також рефетч при зміні параметра.
+
+## Технології
+- React 18
+- Vite
+- axios
 
 ## Запуск
-npm install
-npm run dev
+1. `npm install`
+2. `npm run dev`
+3. Відкрити адресу з терміналу (звично http://localhost:5173)
+
+## Опис
+- Компонент A: завантаження даних сутності за ідентифікатором, стани: `idle | loading | success | error`, можливість повторного запиту.
+- Компонент B: завантаження списку з фільтром за параметром і оновлення при зміні значення.
+
+## Збірка
+- `npm run build`
+- `npm run preview`
